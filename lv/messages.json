@@ -229,6 +229,17 @@
   "popupAttachmentSizeIncreaseHeadline": {
     "message": "Pielikuma izmēra palielināšana"
   },
+  "popupAttachmentSizeIncreaseBody": {
+    "message": "Firefox Relay tagad var pārsūtīt epastus līdz 25 MB, ieskaitot pielikumus.",
+    "description": "DO NOT TRANSLATE \"Firefox Relay\"."
+  },
+  "popupEndOfIntroPricingHeadline": {
+    "message": "Mūsu ievada cenu piedāvājums drīz beigsies!"
+  },
+  "popupEndOfIntroPricingBody": {
+    "message": "Iegādājieties Relay Premium līdz 27. septembrim un izbaudiet neierobežotu maskēšanu par mūsu ievada mēneša cenu.",
+    "description": "DO NOT TRANSLATE \"Relay Premium\"."
+  },
   "popupEndOfIntroPricingCTA": {
     "message": "Jaunināt tagad"
   },
@@ -240,11 +251,59 @@
     "message": "Stundas",
     "description": "This label displayed on top of a large number representing the number of HOURS of the remaining time that the introductory pricing offer is still valid. Please abbreviate if the word exceeds 5 characters."
   },
+  "popupEndOfIntroPricingCountdownMinutes": {
+    "message": "Min.",
+    "description": "This label displayed on top of a large number representing the number of MINUTES of the remaining time that the introductory pricing offer is still valid. There's not much room for this, hence the abbreviation."
+  },
+  "popupEndOfIntroPricingCountdownSeconds": {
+    "message": "Sec.",
+    "description": "This label displayed on top of a large number representing the number of SECONDS of the remaining time that the introductory pricing offer is still valid. There's not much room for this, hence the abbreviation."
+  },
+  "popupCriticalEmailForwardingHeadline": {
+    "message": "Svarīgu epasta ziņojumu pārsūtīšana"
+  },
   "popupPromoBlockingButtonTitle": {
     "message": "Liegt reklāmu e-pasta ziņojumus"
   },
+  "popupPromoBlockingButtonCopy": {
+    "message": "Iespējojiet aizsegam funkciju “Bloķēt reklāmas epastus”, lai mārketinga epasti nenonāktu jūsu iesūtnē."
+  },
   "popupPromoBlockingButtonLearnMore": {
     "message": "Uzzināt vairāk"
+  },
+  "popupBlockPromotionalEmailsBodyNonPremium": {
+    "message": "Izmantojot Relay Premium, varat bloķēt reklāmas epastu nonākšanu jūsu iesūtnē, vienlaikus joprojām ļaujot saņemt epastus, piemēram, kvītis vai piegādes informāciju.",
+    "description": "DO NOT TRANSLATE \"Relay Premium\"."
+  },
+  "popupBundlePromoHeadline_2": {
+    "message": "Pievienojiet Mozilla VPN ar $SAVINGS$ atlaidi.",
+    "description": "DO NOT TRANSLATE \"Mozilla VPN\". This string includes a savings variable, e.g. 50%",
+    "placeholders": {
+      "SAVINGS": {
+        "content": "$1",
+        "example": "50%"
+      }
+    }
+  },
+  "popupBundlePromoHeadline_3": {
+    "message": "Pievienojiet Mozilla VPN, lai saņemtu $SAVINGS$ atlaidi.",
+    "description": "DO NOT TRANSLATE \"Mozilla VPN\". This string includes a savings variable, e.g. 50%",
+    "placeholders": {
+      "SAVINGS": {
+        "content": "$1",
+        "example": "40%"
+      }
+    }
+  },
+  "popupBundlePromoBody_2": {
+    "message": "1 gada plāns, ieskaitot Relay Premium + Mozilla VPN, par $MONTHLY_PRICE$/mēnesī.",
+    "description": "DO NOT TRANSLATE \"Relay Premium\" and \"Mozilla VPN\". This string includes a monthly price variable, e.g. $4.99",
+    "placeholders": {
+      "MONTHLY_PRICE": {
+        "content": "$1",
+        "example": "$4.99"
+      }
+    }
   },
   "popupPhoneMaskingPromoCTA": {
     "message": "Jaunināt tagad"
