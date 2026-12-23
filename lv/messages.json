@@ -230,7 +230,7 @@
     "message": "Pielikuma izmēra palielināšana"
   },
   "popupAttachmentSizeIncreaseBody": {
-    "message": "Firefox Relay tagad var pārsūtīt epastus līdz 25 MB, ieskaitot pielikumus.",
+    "message": "Firefox Relay tagad var pārsūtīt e-pasta ziņojumus līdz 25 MB, ieskaitot pielikumus.",
     "description": "DO NOT TRANSLATE \"Firefox Relay\"."
   },
   "popupEndOfIntroPricingHeadline": {
@@ -260,19 +260,19 @@
     "description": "This label displayed on top of a large number representing the number of SECONDS of the remaining time that the introductory pricing offer is still valid. There's not much room for this, hence the abbreviation."
   },
   "popupCriticalEmailForwardingHeadline": {
-    "message": "Svarīgu epasta ziņojumu pārsūtīšana"
+    "message": "Svarīgu e-pasta ziņojumu pārsūtīšana"
   },
   "popupPromoBlockingButtonTitle": {
     "message": "Liegt reklāmu e-pasta ziņojumus"
   },
   "popupPromoBlockingButtonCopy": {
-    "message": "Iespējojiet aizsegam funkciju “Bloķēt reklāmas epastus”, lai mārketinga epasti nenonāktu jūsu iesūtnē."
+    "message": "Iespējo aizsegam iespēju “Liegt reklāmu un piedāvājumu e-pasta ziņojumus”, lai tirgvedības e-pasta ziņojumi nenonāktu Tavā iesūtnē."
   },
   "popupPromoBlockingButtonLearnMore": {
     "message": "Uzzināt vairāk"
   },
   "popupBlockPromotionalEmailsBodyNonPremium": {
-    "message": "Izmantojot Relay Premium, varat bloķēt reklāmas epastu nonākšanu jūsu iesūtnē, vienlaikus joprojām ļaujot saņemt epastus, piemēram, kvītis vai piegādes informāciju.",
+    "message": "Ar Relay Premium vari liegt reklāmu un piedāvājumu e-pasta ziņojumu nonākšanu Tavā iesūtnē, vienlaicīgi ļaujot saņemt tādus e-pasta ziņojumus kā rēķinus vai piegādes informāciju.",
     "description": "DO NOT TRANSLATE \"Relay Premium\"."
   },
   "popupBundlePromoHeadline_2": {
